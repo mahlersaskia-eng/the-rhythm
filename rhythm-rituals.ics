@@ -1,0 +1,245 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Rhythm//Rituals//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Rhythm · Rituals
+X-WR-CALDESC:Your ritual days in The Rhythm. On the day\, your ritual is 
+ already waiting in the Forum. All times London.
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:r-kamakala-5@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🕯 Ritual 5 · Express · Kamakala Kali
+DESCRIPTION:Mercury cazimi in Capricorn: Mercury in the heart of the Sun 
+ at 11° Capricorn\, exact 17:07 London. Do your ritual any time today. Br
+ ing your workbook\, your sentence for 2027 and a new candle.\n\nYour ritu
+ al in the Forum: https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd
+ 315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:r-kamakala-allow@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🌑 Allow · Dark Moon · Kamakala Kali
+DESCRIPTION:Self-guided closing of the Kamakala Kali cycle\, during the d
+ ay\, before the New Moon at 20:24 London. Your workbook's Dark Moon pages
+ . Venus enters Sagittarius at 08:53 London.\n\nYour ritual in the Forum: 
+ https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:r-mahakali-1@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🕯 Face · Ritual 1 · Mahakali
+DESCRIPTION:New Moon in Capricorn\, exact 20:24 London. The Mahakali cycl
+ e opens: Thrive · The Death of Survival.\n\nYour ritual in the Forum: ht
+ tps://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:r-mahakali-mantra@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Mahakali bija mantra and yantra begin
+DESCRIPTION:Your daily Mahakali practice starts today: the bija mantra an
+ d the yantra.\n\nYour ritual in the Forum: https://app.eden.so/community/
+ b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:r-mahakali-2@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🕯 Ignite · Ritual 2 · Mahakali
+DESCRIPTION:First Quarter Moon in Aries\, exact 20:34 London\, just after
+  Mars turns retrograde on 10 January.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:r-mahakali-3@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🕯 Burn · Ritual 3 · Mahakali
+DESCRIPTION:Full Moon in Leo\, exact 12:17 London. Eclipse season opens.\
+ n\nYour ritual in the Forum: https://app.eden.so/community/b42ad271-5ed8-
+ 44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:r-mahakali-4@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:🕯 Die · Ritual 4 · Mahakali
+DESCRIPTION:Pluto cazimi: the Sun meets Pluto\, exact 08:01 London.\n\nYo
+ ur ritual in the Forum: https://app.eden.so/community/b42ad271-5ed8-44b6-
+ b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:r-mahakali-5@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:🕯 Overflow · Ritual 5 · Mahakali
+DESCRIPTION:A small wealth ritual on Venus trine Jupiter\, exact 02:13 Lo
+ ndon.\n\nYour ritual in the Forum: https://app.eden.so/community/b42ad271
+ -5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-krama@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🖤 New cycle · Krama Kali
+DESCRIPTION:Solar eclipse in Aquarius\, 15:56 London. A new face of Kali 
+ opens The Rhythm. Your rituals for this cycle appear here as they are rel
+ eased.\n\nYour ritual in the Forum: https://app.eden.so/community/b42ad27
+ 1-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-shmashana@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:🖤 New cycle · Shmashana Kali
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-bhadrakali@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:🖤 New cycle · Bhadrakali
+DESCRIPTION:Spring Equinox. A new face of Kali opens The Rhythm. Your rit
+ uals for this cycle appear here as they are released.\n\nYour ritual in t
+ he Forum: https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5
+ cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-shri@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:🖤 New cycle · Shri Kali
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-guhya@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:🖤 New cycle · Guhya Kali
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-shyama@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:🖤 New cycle · Shyama Kali
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-chamunda@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:🖤 New cycle · Chamunda Kali
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-siddha@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:🖤 New cycle · Siddha Kali
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-dakshina@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:🖤 New cycle · Dakshina Kali
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-mahabhairava@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🖤 New cycle · Mahabhairava Kali
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cycle-kamakala@the-rhythm
+DTSTAMP:20261231T090216Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:🖤 New cycle · Kamakala Kali returns
+DESCRIPTION:A new face of Kali opens The Rhythm. Your rituals for this cy
+ cle appear here as they are released.\n\nYour ritual in the Forum: https:
+ //app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+URL:https://app.eden.so/community/b42ad271-5ed8-44b6-b63d-cd315d2f5cbf
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
